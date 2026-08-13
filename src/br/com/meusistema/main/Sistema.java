@@ -11,10 +11,12 @@ public class Sistema {
         meuCarro.setCor("azul");
         // Chamando o método (Comportamento)
         meuCarro.buzinar();
-        // Desafio Rápido: Crie um "Carro 2", de outro modelo e cor, e faça ele buzinar também;
+        
+        // Construindo carro 1(objeto)
         Carro meuCarro2 = new Carro();
         meuCarro2.setModelo("Porsche");
         meuCarro2.setCor("Vermelho");
+        // Chamando o método que está em Carro.java
         meuCarro2.buzinar();
     }
 }
